@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+            background: #171c49;
+            color: white;
+        }
+
+        .contenedor {
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .grid-clientes {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .cliente {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .cliente:hover {
+            transform: scale(1.05);
+        }
+
+        .cliente img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .cliente h3 {
+            margin: 10px 0 5px;
+        }
+
+        .cliente p {
+            font-size: 14px;
+            margin: 5px 0;
+        }
+
+        .testimonio {
+            margin-top: 10px;
+            font-style: italic;
+            color: #555;
+        }
+
+        @media (max-width: 768px) {
+            .grid-clientes {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Nuestros Clientes</h1>
+
+    <div class="contenedor">
+        <div class="grid-clientes">
+
+            <!-- CLIENTE 1 -->
+            <div class="cliente">
+                <img src="img/cliente1.jpg">
+                <h3>Juan Pérez</h3>
+                <p><strong>Empresa:</strong> TechSolutions</p>
+                <p><strong>Ciudad:</strong> Lima</p>
+                <p class="testimonio">"Excelente servicio, la página es rápida y muy fácil de usar. Totalmente recomendado."</p>
+            </div>
+
+            <!-- CLIENTE 2 -->
+            <div class="cliente">
+                <img src="img/cliente2.jpg">
+                <h3>María López</h3>
+                <p><strong>Empresa:</strong> Innovate Perú</p>
+                <p><strong>Ciudad:</strong> Arequipa</p>
+                <p class="testimonio">"Me encantó el diseño, es moderno y profesional. Muy buena experiencia."</p>
+            </div>
+
+            <!-- CLIENTE 3 -->
+            <div class="cliente">
+                <img src="img/cliente3.jpg">
+                <h3>Carlos Díaz</h3>
+                <p><strong>Empresa:</strong> Digital Corp</p>
+                <p><strong>Ciudad:</strong> Cusco</p>
+                <p class="testimonio">"El sistema funciona perfectamente, superó mis expectativas."</p>
+            </div>
+
+            <!-- CLIENTE 4 -->
+            <div class="cliente">
+                <img src="img/cliente4.jpg">
+                <h3>Lucía Torres</h3>
+                <p><strong>Empresa:</strong> Marketing Pro</p>
+                <p><strong>Ciudad:</strong> Trujillo</p>
+                <p class="testimonio">"Muy intuitivo y fácil de usar, excelente trabajo."</p>
+            </div>
+
+            <!-- CLIENTE 5 -->
+            <div class="cliente">
+                <img src="img/cliente5.jpg">
+                <h3>Pedro Gómez</h3>
+                <p><strong>Empresa:</strong> SoftDev SAC</p>
+                <p><strong>Ciudad:</strong> Piura</p>
+                <p class="testimonio">"Gran calidad en el desarrollo, sin duda volvería a contratar."</p>
+            </div>
+
+            <!-- CLIENTE 6 -->
+            <div class="cliente">
+                <img src="img/cliente6.jpg">
+                <h3>Ana Ruiz</h3>
+                <p><strong>Empresa:</strong> Creativa Studio</p>
+                <p><strong>Ciudad:</strong> Iquitos</p>
+                <p class="testimonio">"La mejor decisión fue trabajar con este equipo, muy recomendado."</p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

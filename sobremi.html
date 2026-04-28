@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mí</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        /* SECCIÓN PERFIL */
+        .perfil {
+            text-align: center;
+            padding: 40px;
+            background:rgb(117, 26, 26);
+            color: white;
+        }
+
+        .perfil img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #fff;
+        }
+
+        .datos {
+            margin-top: 20px;
+        }
+
+        .datos p {
+            margin: 5px 0;
+        }
+
+        /* PORTAFOLIO */
+        .portafolio {
+            padding: 40px;
+        }
+
+        .portafolio h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card .contenido {
+            padding: 15px;
+        }
+
+        .card h3 {
+            margin: 0;
+        }
+
+        .card p {
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- PERFIL -->
+    <section class="perfil">
+        <img src="img/perfil.jpg" alt="Foto de perfil">
+
+        <h1>Alexander Victor Sinche Valer</h1>
+
+        <div class="datos">
+            <p><strong>DNI:</strong>72737168</p>
+            <p><strong>Fecha de nacimiento:</strong> 14/004/2006</p>
+            <p><strong>Edad:</strong> 20 años</p>
+            <p><strong>Correo:</strong> alexander@email.com</p>
+            <p><strong>Teléfono:</strong> 918457919</p>
+            <p><strong>Ubicación:</strong> Cerro de pasco, Perú</p>
+        </div>
+    </section>
+
+    <!-- PORTAFOLIO -->
+    <section class="portafolio">
+        <h2>Mi Portafolio</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <img src="img/proy1.jpg">
+                <div class="contenido">
+                    <h3>Proyecto 1</h3>
+                    <p>Sistema de venta de Aplicaiaones Web HTML, CSS y JS.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/proy2.jpg">
+                <div class="contenido">
+                    <h3>Proyecto 2</h3>
+                    <p>Aplicación de gestión de clientes con base de datos.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/proy3.jpg">
+                <div class="contenido">
+                    <h3>Proyecto 3</h3>
+                    <p>Página web responsive para empresa.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/proy4.jpg">
+                <div class="contenido">
+                    <h3>Proyecto 4</h3>
+                    <p>Sistema de inventario con interfaz moderna.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/proy5.jpg">
+                <div class="contenido">
+                    <h3>Proyecto 5</h3>
+                    <p>Aplicación web para reservas online.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="img/proy6.jpg">
+                <div class="contenido">
+                    <h3>Proyecto 6</h3>
+                    <p>Dashboard administrativo con gráficos.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
